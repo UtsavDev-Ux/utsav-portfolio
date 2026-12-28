@@ -260,7 +260,7 @@ export default function Home() {
         </p>
 
         <a
-          href="mailto:your-email@example.com"
+          href="mailto:dvivediutsav@gmail.com"
           className="inline-block mt-10 bg-[#0071e3] text-white px-8 py-4 rounded-full hover:bg-[#0077ed]"
         >
           Say Hello ↗
